@@ -20,9 +20,6 @@
   "scripts": {
     "test": "node tests/run-all.mjs"
   },
-  "engines": {
-    "node": ">=20"
-  },
   "devDependencies": {
     "jsdom": "^31.0.1"
   },

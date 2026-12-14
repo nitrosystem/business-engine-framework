@@ -1,0 +1,40 @@
+{
+  "name": "mini-framework-b",
+  "version": "0.1.0",
+  "description": "A small AngularJS-like framework: reactive data binding, directives, dependency injection and expressions in a few dozen kilobytes, with no build step required.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./extensions/persian-calendar": "./src/extensions/persian-calendar/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node tests/run-all.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  },
+  "keywords": [
+    "framework",
+    "data-binding",
+    "directives",
+    "reactive",
+    "dependency-injection",
+    "angularjs",
+    "lightweight"
+  ],
+  "author": "Hossein",
+  "license": "MIT"
+}

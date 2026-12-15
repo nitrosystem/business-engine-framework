@@ -1,5 +1,5 @@
 // ============================================================================
-//  mini-framework-b - BApp (the central hub)
+//  business-engine-framework - BApp (the central hub)
 //
 //  The app is the place where everything meets:
 //    - registries:   service / directive / filter / function / controller / use(plugin)

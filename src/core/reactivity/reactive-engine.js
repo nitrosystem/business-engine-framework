@@ -1,5 +1,5 @@
 // ============================================================================
-//  ReactiveEngine - the reactivity of mini-framework-b (one instance per app context)
+//  ReactiveEngine - the reactivity of business-engine-framework (one instance per app context)
 //
 //  How it works (short version):
 //   1. A property becomes reactive LAZILY: only when somebody listens to it.

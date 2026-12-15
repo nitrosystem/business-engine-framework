@@ -1,4 +1,4 @@
-// Public API of mini-framework-b. Applications import only from here.
+// Public API of business-engine-framework. Applications import only from here.
 export { BApp } from './app.js';
 export { createBApp } from './create-app.js';
 export { ExpressionService } from './services/expression.service.js';

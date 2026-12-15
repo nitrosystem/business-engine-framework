@@ -1,4 +1,4 @@
-# mini-framework-b
+# business-engine-framework
 
 A small AngularJS-like framework: reactive data binding, directives, dependency injection and
 expressions, with no build step required.

@@ -1,5 +1,5 @@
 {
-  "name": "mini-framework-b",
+  "name": "business-engine-framework",
   "version": "0.1.0",
   "description": "A small AngularJS-like framework: reactive data binding, directives, dependency injection and expressions in a few dozen kilobytes, with no build step required.",
   "type": "module",

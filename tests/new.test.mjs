@@ -1,21 +1,8 @@
-import {
-JSDOM
-}
-  from 'jsdom';
-import {
-readFileSync,
-readdirSync,
-statSync
-}
-  from 'fs';
-import {
-fileURLToPath
-}
-  from 'url';
-import {
-dirname
-}
-  from 'path';
+import { JSDOM } from 'jsdom';
+import { readFileSync, readdirSync, statSync } from 'fs';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+
 process.chdir(dirname(fileURLToPath(import.meta.url))); // relative paths below are relative to tests/
 const dom = new JSDOM('<!doctype html><body></body>');
 globalThis.document = dom.window.document;
